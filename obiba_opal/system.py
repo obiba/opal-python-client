@@ -584,7 +584,7 @@ class RESTService:
         try:
             if method in ["POST", "PUT"]:
                 request = service.make_request_with_content_type(
-                    args.method, args.content_type, args.accept, args.headers
+                    args.method, args.content_type, args.accept, args.headers, args.content
                 )
             else:
                 request = service.make_request(args.method, args.accept, args.headers)
